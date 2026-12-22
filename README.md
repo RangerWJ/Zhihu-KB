@@ -65,7 +65,7 @@
 
 ```powershell
 # 克隆并进入仓库目录
-git clone <your-repo-url> zhihu-kb
+git clone https://github.com/RRRyan-sudo/Zhihu-KB.git zhihu-kb
 cd zhihu-kb
 
 # 创建虚拟环境并安装（以 Windows PowerShell 为例，推荐 uv）
