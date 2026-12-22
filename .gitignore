@@ -1,0 +1,35 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local authentication state (NEVER commit!)
+.env
+.env.*
+!.env.example
+.auth/
+
+# Personal knowledge base data & AI conversations (strictly local-only)
+resource/
+topic/
+conversations/
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies & build outputs
+render/node_modules/
+render/dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

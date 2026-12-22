@@ -1,0 +1,146 @@
+/* Google Material Design 3 Design Tokens (Light / Warm Paper / Dark) */
+
+:root,
+[data-theme="light"] {
+  --md-bg: #f8fafd;
+  --md-surface: #ffffff;
+  --md-surface-2: #f0f4f9;
+  --md-surface-hover: #e8eef7;
+  --md-border: #e1e5ec;
+  --md-border-strong: #c7cdd8;
+
+  --md-ink: #1f1f1f;
+  --md-ink-secondary: #5f6368;
+  --md-ink-muted: #80868b;
+
+  --md-primary: #1a73e8;
+  --md-primary-hover: #1557b0;
+  --md-primary-container: #d3e3fd;
+  --md-on-primary-container: #041e49;
+
+  --md-chip-bg: #eef2f8;
+  --md-chip-active-bg: #d3e3fd;
+  --md-chip-active-ink: #0b57d0;
+
+  --md-accent-green: #137333;
+  --md-accent-green-bg: #e6f4ea;
+  --md-accent-amber: #b06000;
+  --md-accent-amber-bg: #fef7e0;
+  --md-accent-purple: #7627bb;
+  --md-accent-purple-bg: #f3e8fd;
+
+  --md-shadow-sm: 0 1px 2px rgba(60, 64, 67, 0.08), 0 1px 3px 1px rgba(60, 64, 67, 0.05);
+  --md-shadow-md: 0 2px 6px rgba(60, 64, 67, 0.12), 0 1px 2px rgba(60, 64, 67, 0.08);
+  --md-shadow-lg: 0 8px 24px rgba(60, 64, 67, 0.16);
+  --md-code-bg: #f4f6f9;
+}
+
+[data-theme="paper"] {
+  --md-bg: #f3eee2;
+  --md-surface: #faf6ec;
+  --md-surface-2: #efe8d8;
+  --md-surface-hover: #e7decb;
+  --md-border: #dfd6c3;
+  --md-border-strong: #c8bca6;
+
+  --md-ink: #2b261e;
+  --md-ink-secondary: #5e5548;
+  --md-ink-muted: #877c6b;
+
+  --md-primary: #1a73e8;
+  --md-primary-hover: #1557b0;
+  --md-primary-container: #e3d8bf;
+  --md-on-primary-container: #2b261e;
+
+  --md-chip-bg: #ece4d2;
+  --md-chip-active-bg: #dfd2b5;
+  --md-chip-active-ink: #1f1b14;
+
+  --md-accent-green: #1e6b3a;
+  --md-accent-green-bg: #e4f0e4;
+  --md-accent-amber: #965200;
+  --md-accent-amber-bg: #f8ebd0;
+  --md-accent-purple: #6b2fa8;
+  --md-accent-purple-bg: #efe4f7;
+
+  --md-shadow-sm: 0 1px 2px rgba(43, 38, 30, 0.07);
+  --md-shadow-md: 0 2px 8px rgba(43, 38, 30, 0.12);
+  --md-shadow-lg: 0 8px 24px rgba(43, 38, 30, 0.16);
+  --md-code-bg: #efe9dc;
+}
+
+[data-theme="dark"] {
+  --md-bg: #131314;
+  --md-surface: #1e1f20;
+  --md-surface-2: #282a2c;
+  --md-surface-hover: #333639;
+  --md-border: #333639;
+  --md-border-strong: #4a4e52;
+
+  --md-ink: #e3e3e3;
+  --md-ink-secondary: #b0b5bc;
+  --md-ink-muted: #868c94;
+
+  --md-primary: #8ab4f8;
+  --md-primary-hover: #aecbfa;
+  --md-primary-container: #004a77;
+  --md-on-primary-container: #c2e7ff;
+
+  --md-chip-bg: #282a2c;
+  --md-chip-active-bg: #004a77;
+  --md-chip-active-ink: #c2e7ff;
+
+  --md-accent-green: #81c995;
+  --md-accent-green-bg: #1b3224;
+  --md-accent-amber: #fdd663;
+  --md-accent-amber-bg: #362c14;
+  --md-accent-purple: #d7aefb;
+  --md-accent-purple-bg: #322042;
+
+  --md-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --md-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --md-shadow-lg: 0 10px 28px rgba(0, 0, 0, 0.55);
+  --md-code-bg: #25272a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--md-bg);
+  color: var(--md-ink);
+  font-family: "Inter", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--md-border-strong);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--md-ink-muted);
+}
